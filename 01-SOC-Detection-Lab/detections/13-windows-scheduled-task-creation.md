@@ -93,4 +93,4 @@ One scheduled-task creation event was captured by Windows Security auditing, for
 
 ### Splunk Detection Result
 
-![Windows Scheduled Task Creation Detection](../screenshots/13-windows-scheduled-task-creation.png)
+![Windows Scheduled Task Creation Detection](../13-windows-scheduled-task-creation.png)
