@@ -64,7 +64,7 @@ No malicious activity was confirmed.
 
 Add the screenshot of the successful Splunk search here:
 
-![Suspicious PowerShell Execution](../Suspicious PowerShell Execution.png)
+![Suspicious PowerShell Execution](../SSuspicious PowerShell Execution.png)
 
 ## Status
 
