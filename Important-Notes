@@ -1,0 +1,59 @@
+### There are two questions 
+1. Is the activity actually malicious?
+2. Did your detection system identify it correctly?
+
+  # SOC Analyst — Essential Terminology
+
+## 1. Detection Outcomes
+
+| Term | Meaning | Memory trick |
+|---|---|---|
+| True Positive (TP) | Real threat correctly detected | Threat caught |
+| False Positive (FP) | Normal activity incorrectly flagged | False alarm |
+| True Negative (TN) | Normal activity correctly ignored | All clear |
+| False Negative (FN) | Real threat not detected | Threat missed |
+
+**Remember:**
+- TP = Threat caught.
+- FP = False alarm.
+- TN = Normal activity ignored correctly.
+- FN = Threat missed.
+
+## 2. Essential SOC Vocabulary
+
+| Term | Simple definition |
+|---|---|
+| SIEM | Platform that collects and analyses security logs. |
+| Event | An activity that happened on a system. |
+| Log | Recorded evidence of system activity. |
+| Alert | Notification of potentially suspicious activity. |
+| Incident | A security event or series of events requiring response. |
+| IOC | Indicator that may suggest a compromise. |
+| TTP | Attacker tactics, techniques and procedures. |
+| Detection Rule | Logic that identifies suspicious activity. |
+| Triage | Initial assessment of an alert. |
+| Correlation | Connecting related events to understand activity. |
+| Baseline | Understanding of normal system behaviour. |
+| Severity | How serious a security issue is. |
+
+## 3. Important Detection Measurements
+
+**Precision:** How many generated alerts are genuinely malicious?
+
+Precision = TP / (TP + FP)
+
+**Recall:** How many actual threats were detected?
+
+Recall = TP / (TP + FN)
+
+## 4. Three Important Analyst Principles
+
+1. An event is not automatically an attack.
+2. An alert is not automatically a confirmed incident.
+3. Always investigate evidence before reaching a conclusion.
+
+## 5. The SOC Investigation Mindset
+
+Identify → Triage → Investigate → Correlate → Determine → Respond → Document.
+
+**My goal:** Find genuine threats, minimise false alarms and avoid missing malicious activity.
