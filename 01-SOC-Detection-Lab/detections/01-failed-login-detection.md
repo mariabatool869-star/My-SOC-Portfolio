@@ -53,4 +53,4 @@ Basic detection logic tested successfully.
 
 The following screenshot shows the Windows Event ID 4625 event successfully received by Splunk.
 
-![Splunk Failed Login Detection](../screenshots/failed-login-detection.png)
+![Splunk Failed Login Detection](../failed-login-detection.png)
