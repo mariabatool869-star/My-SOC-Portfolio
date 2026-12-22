@@ -28,6 +28,42 @@ The lab simulates a small enterprise environment where Windows security events a
 | Splunk Enterprise 10.9 | Centralised log analysis |
 | Tailscale | Private connectivity between lab systems |
 
+---
+
+## 9. SOC Lab Architecture
+
+The following diagram illustrates the architecture of my SOC Detection and Monitoring Lab, showing how Windows security events are collected, forwarded, and analysed using Splunk Enterprise.
+
+```mermaid
+flowchart TD
+    subgraph WINDOWS["Windows Server 2022"]
+        AD["Active Directory"]
+        SEC["Windows Security Logs"]
+        SYS["Sysmon Events"]
+    end
+
+    AD --> SEC
+    AD --> SYS
+
+    SEC --> UF["Splunk Universal Forwarder"]
+    SYS --> UF
+
+    UF --> TS["Tailscale Private Connectivity"]
+
+    subgraph UBUNTU["Ubuntu Server 24.04"]
+        SPLUNK["Splunk Enterprise 10.9"]
+    end
+
+    TS -->|Port 9997| SPLUNK
+
+    SPLUNK --> SEARCH["Log Indexing and SPL Searches"]
+    SEARCH --> SOC["SOC Analyst Investigation"]
+```
+
+**Log flow:** Windows Server → Windows Security and Sysmon → Splunk Universal Forwarder → Tailscale → Ubuntu Server → Splunk Enterprise → SOC Investigation.
+
+
+
 ## 4. Detection Use Cases
 
 - Windows failed logon detection (Event ID 4625).
