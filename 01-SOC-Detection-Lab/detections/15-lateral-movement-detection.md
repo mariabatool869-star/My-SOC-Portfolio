@@ -65,7 +65,7 @@ This detection demonstrates Windows authentication-log analysis, Splunk searchin
 
 ## Evidence
 
-Screenshot: `../15-lateral-movement-detection.png`
+![Detection 15 — Lateral Movement Investigation](../15-lateral-movement-detection.png)
 
 ## Tools Used
 
